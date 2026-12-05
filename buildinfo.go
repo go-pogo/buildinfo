@@ -88,7 +88,7 @@ func New(version string) *BuildInfo {
 	}
 }
 
-const ErrNoBuildInfo = "no build information available"
+const ErrNoBuildInfo errors.Msg = "no build information available"
 
 // Read creates a new [BuildInfo] by reading the debug buildinfo using
 // [debug.ReadBuildInfo] and Setting its keys using the read values.
