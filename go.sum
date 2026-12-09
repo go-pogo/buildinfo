@@ -1,5 +1,5 @@
-github.com/go-pogo/errors v0.13.0-rc1 h1:FV9nriDm7YgMdIIabZxU+T+DwVYBtSvI4vbx58IOVy0=
-github.com/go-pogo/errors v0.13.0-rc1/go.mod h1:H9I+TCCl78Mz3LDOoS/ovj17l2HTOEXes31okQqUI3M=
+github.com/go-pogo/errors v0.13.0-rc2 h1:ochZ4Uh1icxs49vU4xOrQTUWUzDz/3F2j3gWRCDO+Rs=
+github.com/go-pogo/errors v0.13.0-rc2/go.mod h1:H9I+TCCl78Mz3LDOoS/ovj17l2HTOEXes31okQqUI3M=
 github.com/go-pogo/writing v0.2.1 h1:ADbRge9Y8NP0IH5glF5rtWHbeisQVj4ST2RmDVWVN2g=
 github.com/go-pogo/writing v0.2.1/go.mod h1:zWxGBJVXMLwog3cYVR6pKvihi2SwxurZrKmFOLwa314=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
